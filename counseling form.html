@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counseling Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        
+        :root {
+            --primary-color: #00796b; 
+            --secondary-color: #e0f2f1; 
+            --text-dark: #333;
+            --text-light: #555;
+            --shadow-light: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+         
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #b2dfdb 100%); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .login-wrapper {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+           
+            box-shadow: 0 10px 30px var(--shadow-light); 
+            max-width: 380px;
+            width: 90%; 
+            text-align: center;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .login-box:hover {
+            transform: translateY(-2px); /* Subtle lift on hover */
+        }
+
+ 
+        .logo-text {
+            color: var(--primary-color); 
+            font-size: 2.2em; /* Slightly larger for emphasis */
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: var(--text-dark);
+            font-weight: 400; /* Lighter weight for a softer feel */
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+
+
+ 
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #c8e6c9; /* Very light green border */
+            border-radius: 8px;
+            font-size: 1em;
+            color: var(--text-dark);
+            /* Subtle inner shadow for depth */
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05); 
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        input::placeholder {
+            color: #bdbdbd;
+        }
+
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #4db6ac; /* Accent color on focus */
+            outline: none;
+            box-shadow: 0 0 8px rgba(77, 182, 172, 0.4);
+        }
+
+        /* --- 4. Button Styling --- */
+        .login-button {
+            width: 100%;
+            padding: 14px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .login-button:hover {
+            background-color: #004d40;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .login-button::before { 
+            content: "Secure Login";
+        }
+
+
+        .links {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: var(--text-light);
+        }
+
+        .links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .links a:hover {
+            color: #004d40;
+            text-decoration: underline;
+        }
+
+        .divider {
+            color: #ccc;
+            margin: 0 10px;
+            font-weight: 300;
+        }
+    </style>
+    </head>
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-box">
+            
+            <h1 class="logo-text">counseling</h1>
+            <h2>Login</h2>
+            <p class="subtitle">Please log in to access your sessions and resources.</p>
+            
+            <form action="#" method="POST">
+                
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="client@example.com" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                
+                <button type="submit" class="login-button"></button>
+                
+                <div class="links">
+                    <a href="#">Forgot Password?</a>
+                    <span class="divider">|</span>
+                    <a href="#"> Sign Up</a>
+                </div>
+            </form>
+            
+        </div>
+    </div>
+
+</body>
+</html>
